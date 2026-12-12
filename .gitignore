@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Logs / local
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Leftover / duplicate files (kept locally, not published)
+_to_delete/
+optimization_module .py

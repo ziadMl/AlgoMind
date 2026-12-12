@@ -1,0 +1,7 @@
+﻿case,size,adjacent_inversions,auto_choice,insertion_comparisons,merge_comparisons
+adjacent_swap,1000,1,Insertion Sort,1000,4933
+far_swap,1000,2,Insertion Sort,2994,5930
+first_to_end,1000,1,Insertion Sort,1997,4941
+last_to_front,1000,1,Insertion Sort,1997,5922
+swapped_pairs_every_10,1000,100,Merge Sort,1098,4984
+halves_swapped,1000,1,Insertion Sort,250998,4932
